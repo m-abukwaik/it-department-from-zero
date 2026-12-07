@@ -19,6 +19,16 @@ Each phase is standalone and follows the real order of work: assess, build the f
 | 09 | [Documentation, Reporting and KPIs](09-documentation-reporting-kpis.md) | Runbooks, KPIs, monthly report |
 | 10 | [Network Handover to Another Party](10-network-handover-to-another-party.md) | Access removal, documentation, sign-off |
 
+## Ready-to-use templates
+| # | Template | Use |
+|---|---|---|
+| 01 | [Asset Register](templates/01-asset-register.md) | Track every device from purchase to disposal |
+| 02 | [Vendor and License Register](templates/02-vendor-and-license-register.md) | Contracts, SLAs, renewals |
+| 03 | [Monthly IT Report](templates/03-monthly-it-report.md) | 1-page KPI report for management |
+| 04 | [Site Survey Form](templates/04-site-survey-form.md) | Before setting up a new office, site or camp |
+| 05 | [Major Incident Checklist](templates/05-major-incident-checklist.md) | Outages, ransomware, data breach |
+| 06 | [IT Service Catalogue](templates/06-it-service-catalogue.md) | What IT provides, how to request it, target times |
+
 ## Related hands-on playbooks
 - [MikroTik Playbook](https://github.com/m-abukwaik/mikrotik-playbook)
 - [Meraki Playbook](https://github.com/m-abukwaik/meraki-playbook)
