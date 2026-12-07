@@ -17,6 +17,7 @@ Each phase is standalone and follows the real order of work: assess, build the f
 | 07 | [Physical Security: CCTV, Access Control and Attendance](07-physical-security-cctv-access-attendance.md) | Cameras, doors, HR attendance |
 | 08 | [Budget, Vendors and Licensing](08-budget-vendors-licensing.md) | CAPEX / OPEX, SLA / NDA, renewals |
 | 09 | [Documentation, Reporting and KPIs](09-documentation-reporting-kpis.md) | Runbooks, KPIs, monthly report |
+| 10 | [Network Handover to Another Party](10-network-handover-to-another-party.md) | Access removal, documentation, sign-off |
 
 ## Related hands-on playbooks
 - [MikroTik Playbook](https://github.com/m-abukwaik/mikrotik-playbook)
